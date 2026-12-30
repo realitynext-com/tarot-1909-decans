@@ -16,7 +16,7 @@ Click a card to read its meaning on realitynext.com.
 ## On the site
 
 - [Tarot by decan: all 36 cards and the card of the day](https://realitynext.com/en/tarot)
-- In other languages: [español](https://realitynext.com/es/tarot), [português](https://realitynext.com/pt/tarot), [italiano](https://realitynext.com/it/tarot), [français](https://realitynext.com/fr/tarot), [Deutsch](https://realitynext.com/de/tarot), [polski](https://realitynext.com/pl/tarot)
+- In other languages: [español](https://realitynext.com/es/tarot), [português](https://realitynext.com/pt/tarot), [italiano](https://realitynext.com/it/tarocchi), [français](https://realitynext.com/fr/tarot), [Deutsch](https://realitynext.com/de/tarot), [polski](https://realitynext.com/pl/tarot)
 
 ## Download
 
